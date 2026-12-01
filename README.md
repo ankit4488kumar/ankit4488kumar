@@ -7,7 +7,7 @@ Data Scientist - Gen AI
 Data Scientist||Gerenative AI||Translate data into decision||
 
 *   🌍  I'm based in Noida, India.
-*   ✉️  You can contact me at <a href="mailto:akki27raj@gmail.com" target="_blank" rel="noreferrer"><img
+*   ✉️  You can contact me at <a href="mailto:barnwal27ankitkr@gmail.com" target="_blank" rel="noreferrer"><img
                   src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="18" height="18"></a>  and  <a href="https://www.linkedin.com/in/ankit-kumar-bb2322171/" target="_blank" rel="noreferrer"><img
                   src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="18" height="18"></a>.
 *   :rocket: I'm currently working at [Optum](https://www.optum.com/en/)
